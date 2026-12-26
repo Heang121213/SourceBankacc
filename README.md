@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SecureBank Lab — Mobile banking security engineering
 
 A fictional, closed classroom lab for Software Security Technology / Secure Coding. Students reverse engineer a Kotlin Android client, map a secure API workflow, reconcile a historical defective ledger, and write regression tests. The **live backend does not contain a deliberately exploitable banking endpoint**. The defective historical data is immutable, synthetic evidence, separate from live balances. The ATM is a web page that marks training credits as dispensed; no money is real.
@@ -95,3 +96,6 @@ This educational implementation is **not production banking software**. It omits
 
 
 
+=======
+# SourceBankacc
+>>>>>>> acb2f6b4860aa52d812e809a66f6630d181781f5
